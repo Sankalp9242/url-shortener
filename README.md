@@ -148,8 +148,8 @@ Redirect to Original URL
 👨‍💻 Author
 
 Sankalp Sandugade
-Java Backend / Full Stack Developer
-MCA Graduate
+Java Backend 
 
-📌 Actively seeking Java / Backend / Full Stack fresher roles
+
+📌 Actively seeking Java Backend roles
 
